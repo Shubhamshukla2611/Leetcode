@@ -343,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/Shubhamshukla2611/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Shubhamshukla2611/Leetcode/tree/master/0070-climbing-stairs) |
+| [0258-add-digits](https://github.com/Shubhamshukla2611/Leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Shubhamshukla2611/Leetcode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Shubhamshukla2611/Leetcode/tree/master/0509-fibonacci-number) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/Shubhamshukla2611/Leetcode/tree/master/0668-kth-smallest-number-in-multiplication-table) |
@@ -616,6 +617,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Shubhamshukla2611/Leetcode/tree/master/0258-add-digits) |
 | [2717-semi-ordered-permutation](https://github.com/Shubhamshukla2611/Leetcode/tree/master/2717-semi-ordered-permutation) |
 ## Bubble Sort
 |  |
@@ -631,4 +633,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Shubhamshukla2611/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Shubhamshukla2611/Leetcode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
