@@ -15,8 +15,6 @@ public:
                 }
                 int j=b+1;
                 int k=n-1;
-               
-
                 while(j<k){
                     long long sum=(long long )nums[a]+nums[b]+nums[j]+nums[k];
                     if(sum==target){
